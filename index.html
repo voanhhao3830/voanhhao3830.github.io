@@ -8,155 +8,56 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
     rel="stylesheet"
   />
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
-  <!-- Decorative background -->
-  <div class="bg-grid" aria-hidden="true"></div>
-  <div class="bg-glow" aria-hidden="true"></div>
-
   <main id="top">
-    <!-- Hero -->
-    <section class="hero" id="hero">
-      <canvas class="hero__scene" id="scene" aria-hidden="true"></canvas>
-      <div class="hero__content reveal">
-        <!-- <p class="hero__eyebrow">Computer Vision · Spatial Intelligence</p> -->
-        <h1 class="hero__title">
-          I explore machines in
-          <span class="grad">space and time.</span>
-        </h1>
-        <!-- <p class="hero__lede">
-          I'm a Master's student focused on
-          <strong>4D scene understanding</strong> - lifting model intelligence from the
-          image plane into space and time to power applications in
-          <strong>autonomous driving</strong> and <strong>robotics</strong>.
-        </p> -->
-        <div class="hero__actions">
-          <a href="assets/HaoVo_Resume.pdf" target="_blank" rel="noopener" class="btn btn--ghost btn--icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3v4a1 1 0 0 0 1 1h4"/><path d="M17 21H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7l5 5v11a2 2 0 0 1-2 2z"/><path d="M9 13h6M9 17h6"/></svg>
-            CV
-          </a>
-          <a href="https://scholar.google.com/citations?user=VVxHHgwAAAAJ&hl=en&oi=ao" target="_blank" rel="noopener" class="btn btn--ghost btn--icon">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2 1 8l11 6 9-4.91V16h2V8L12 2zM5 13.18V17c0 1.79 3.13 3.25 7 3.25s7-1.46 7-3.25v-3.82L12 16l-7-2.82z"/></svg>
-            Google Scholar
-          </a>
-          <a href="mailto:voanhhao3830@gmail.com" class="btn btn--ghost btn--icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>
-            Gmail
-          </a>
-          <a href="https://github.com/voanhhao3830" target="_blank" rel="noopener" class="btn btn--ghost btn--icon">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.37.5 0 5.87 0 12.5c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.34-5.47-5.96 0-1.32.47-2.39 1.24-3.23-.12-.31-.54-1.53.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.65.24 2.87.12 3.18.77.84 1.24 1.91 1.24 3.23 0 4.63-2.81 5.65-5.49 5.95.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58C20.56 22.29 24 17.79 24 12.5 24 5.87 18.63.5 12 .5z"/></svg>
-            GitHub
-          </a>
-          <!-- <a href="https://www.linkedin.com/in/haovo0602/" target="_blank" rel="noopener" class="btn btn--ghost btn--icon">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.03-1.85-3.03-1.85 0-2.14 1.45-2.14 2.94v5.66H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.61 0 4.28 2.38 4.28 5.47v6.27zM7.12 20.45H3.56V9h3.56v11.45zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12z"/></svg>
-            LinkedIn
-          </a> -->
-        </div>
-        <!-- <ul class="hero__meta">
-          <li><span class="dotk"></span>University of Arkansas</li>
-          <li><span class="dotk"></span>Advised by Dr. Ngan Le</li>
-          <li><span class="dotk"></span>CVPR · NeurIPS · TMLR</li>
-        </ul> -->
-      </div>
-
-      <div class="hero__avatar reveal">
-        <div class="avatar-ring">
-          <img src="assets/hao_vo.jpg" alt="Portrait of Hao Vo" />
-        </div>
-        <!-- <div class="avatar-badge">
-          <span class="avatar-badge__pulse"></span>
-          Coding now
-        </div> -->
-      </div>
-    </section>
-
-    <!-- About -->
-    <section class="section" id="about">
-      <div class="section__head reveal">
-        <!-- <span class="section__index">01</span> -->
-        <h2 class="section__title">About</h2>
-      </div>
-
-      <div class="about reveal">
+    <section class="intro" id="about" aria-labelledby="intro-title">
+      <div class="intro__content">
+        <h1 id="intro-title">Hao Vo</h1>
         <div class="about__text">
           <p>
-            Hello, I'm Hao (Hank), MSc student at UofA, advised by
+            Hello, I'm Hao, MSc student at UofA, advised by
             <a href="https://scholar.google.com/citations?user=8ck0k_UAAAAJ&hl=en" target="_blank" rel="noopener">Dr. Ngan Le</a>.
             My research focuses on <span class="highlight">spatial and physical understanding</span> -
-            injecting geometric and physical priors into robotic systems. 
-          
-            <br><br>
+            injecting geometric and physical priors into robotic systems.
+          </p>
+          <p>
             Longer term, I aim to help these systems act reliably, advancing from task-specific
             solutions toward general-purpose, collaborative autonomy.
           </p>
         </div>
+        <div class="intro__links">
+          <a href="https://scholar.google.com/citations?user=VVxHHgwAAAAJ&hl=en&oi=ao" target="_blank" rel="noopener" class="profile-link">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2 1 8l11 6 9-4.91V16h2V8L12 2zM5 13.18V17c0 1.79 3.13 3.25 7 3.25s7-1.46 7-3.25v-3.82L12 16l-7-2.82z"/></svg>
+            Google Scholar
+          </a>
+          <a href="mailto:voanhhao3830@gmail.com" class="profile-link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>
+            Gmail
+          </a>
+          <a href="https://github.com/voanhhao3830" target="_blank" rel="noopener" class="profile-link">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.37.5 0 5.87 0 12.5c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.34-5.47-5.96 0-1.32.47-2.39 1.24-3.23-.12-.31-.54-1.53.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.65.24 2.87.12 3.18.77.84 1.24 1.91 1.24 3.23 0 4.63-2.81 5.65-5.49 5.95.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58C20.56 22.29 24 17.79 24 12.5 24 5.87 18.63.5 12 .5z"/></svg>
+            GitHub
+          </a>
 
-        <aside class="news" aria-label="News">
-          <h3 class="news__title">News</h3>
-          <ul class="news__list">
-            <!-- <li class="news__item">
-              <span class="news__date">July 2026</span>
-              <span class="news__icon" aria-hidden="true">🌱</span>
-              <p class="news__text">Found someone wonderful</p>
-            </li> -->
-            <li class="news__item">
-              <span class="news__date">Sep 2026</span>
-              <span class="news__icon" aria-hidden="true">🎉</span>
-              <p class="news__text">Two papers accepted to <strong>NeurIPS 2026</strong>.</p>
-            </li>
-            <li class="news__item">
-              <span class="news__date">Jul 2026</span>
-              <span class="news__icon" aria-hidden="true">🎉</span>
-              <p class="news__text">One paper accepted to <strong>ACM MM 2026</strong>.</p>
-            </li>
-            <li class="news__item">
-              <span class="news__date">May 2026</span>
-              <span class="news__icon" aria-hidden="true">🎉</span>
-              <p class="news__text">One paper accepted to <strong>TMLR 2026</strong>.</p>
-            </li>
-            <li class="news__item">
-              <span class="news__date">Feb 2026</span>
-              <span class="news__icon" aria-hidden="true">🎉</span>
-              <p class="news__text">One paper accepted to <strong>CVPR 2026</strong>.</p>
-            </li>
-            <li class="news__item">
-              <span class="news__date">May 2025</span>
-              <span class="news__icon" aria-hidden="true">✈️</span>
-              <p class="news__text">Started my <strong>MSc @ UARK</strong>.</p>
-            </li>
-            <li class="news__item">
-              <span class="news__date">Dec 2024</span>
-              <span class="news__icon" aria-hidden="true">🎓</span>
-              <p class="news__text">Earned my <strong>BS @ VNUHCM-UIT</strong>.</p>
-            </li>
-            <li class="news__item">
-              <span class="news__date">Apr 2024</span>
-              <span class="news__icon" aria-hidden="true">🎉</span>
-              <p class="news__text">One paper accepted to <strong>CVPRW 2024</strong>.</p>
-            </li>
-            <li class="news__item">
-              <span class="news__date">Sep 2023</span>
-              <span class="news__icon" aria-hidden="true">💼</span>
-              <p class="news__text">Started working at <strong>viAct</strong>.</p>
-            </li>
-          </ul>
-        </aside>
+        </div>
       </div>
+      <img class="intro__avatar" src="assets/hao_vo.jpg" alt="Portrait of Hao Vo" width="224" height="224" />
     </section>
 
-    <!-- Publications -->
+
     <section class="section" id="publications">
-      <div class="section__head reveal">
-        <!-- <span class="section__index">02</span> -->
+      <div class="section__head">
+
         <h2 class="section__title">Selected Publications</h2>
       </div>
 
       <div class="pubs">
-        <article class="pub reveal">
+        <article class="pub">
           <a class="pub__thumb" href="https://uark-aicv.github.io/PhyDEX/" target="_blank" rel="noopener" aria-label="PhyDEX project webpage: robot throwing an object">
             <video autoplay muted loop playsinline preload="metadata" poster="assets/thumbnails/phydex.webp" aria-label="Robot throwing an object into a tray">
               <source src="assets/thumbnails/phydex.mp4" type="video/mp4" />
@@ -190,8 +91,7 @@
           </div>
         </article>
 
-        <!-- 1 -->
-        <article class="pub reveal">
+        <article class="pub">
           <a class="pub__thumb" href="#" aria-label="SemLT3D thumbnail">
             <img src="assets/thumbnails/semlt3d.png" alt="SemLT3D thumbnail placeholder" />
           </a>
@@ -223,8 +123,7 @@
           </div>
         </article>
 
-        <!-- 3 -->
-        <article class="pub reveal">
+        <article class="pub">
           <a class="pub__thumb" href="#" aria-label="DRIVESPATIAL thumbnail">
             <img src="assets/thumbnails/drivespatial.png" alt="DRIVESPATIAL thumbnail placeholder" />
           </a>
@@ -260,8 +159,7 @@
           </div>
         </article>
 
-        <!-- 2 -->
-        <article class="pub reveal">
+        <article class="pub">
           <a class="pub__thumb" href="#" aria-label="OmniSpace thumbnail">
             <img src="assets/thumbnails/omnispace.png" alt="OmniSpace thumbnail placeholder" />
           </a>
@@ -289,8 +187,7 @@
           </div>
         </article>
 
-        <!-- 4 -->
-        <article class="pub reveal">
+        <article class="pub">
           <a class="pub__thumb" href="#" aria-label="Helmet detection thumbnail">
             <img src="assets/thumbnails/cvprw.png" alt="Helmet detection thumbnail placeholder" />
           </a>
@@ -318,8 +215,7 @@
           </div>
         </article>
 
-        <!-- 5 -->
-        <article class="pub reveal">
+        <article class="pub">
           <a class="pub__thumb" href="#" aria-label="MVDGC thumbnail">
             <img src="assets/thumbnails/mvcyde.png" alt="MVDGC thumbnail placeholder" />
           </a>
@@ -346,8 +242,8 @@
             </div>
           </div>
         </article>
-        <!-- 6 -->
-        <article class="pub reveal">
+
+        <article class="pub">
           <a class="pub__thumb" href="#" aria-label="Refer-CityFlow thumbnail">
             <img src="assets/thumbnails/refer-cityflow.png" alt="Refer-CityFlow thumbnail placeholder" />
           </a>
@@ -378,75 +274,7 @@
       </div>
     </section>
 
-    <!-- Awards -->
-    <section class="section" id="awards">
-      <div class="section__head reveal">
-        <!-- <span class="section__index">03</span> -->
-        <h2 class="section__title">Awards</h2>
-      </div>
-
-      <ol class="awards">
-        <li class="award reveal">
-          <span class="award__year">2024</span>
-          <div class="award__body">
-            <h3>First Prize</h3>
-            <p>AI City Challenge (Track 5), NVIDIA</p>
-            <p class="award__desc">Built detection models that stay reliable under extreme conditions, including long-tailed classes, fog, edge cases, and distribution shift.</p>
-          </div>
-        </li>
-
-        <li class="award reveal">
-          <span class="award__year">2022</span>
-          <div class="award__body">
-            <h3>First Prize</h3>
-            <p>Vietnam HCM AI Challenge</p>
-            <p class="award__desc">Built an interactive multi-modal video retrieval system that searches terabyte-scale data in under a second.</p>
-          </div>
-        </li>
-
-        <li class="award reveal">
-          <span class="award__year">2025</span>
-          <div class="award__body">
-            <h3>Second Prize</h3>
-            <p>Vietnam Ministerial-level Scientific Research</p>
-          </div>
-        </li>
-
-
-        <li class="award reveal">
-          <span class="award__year">2023</span>
-          <div class="award__body">
-            <h3>Second Prize</h3>
-            <p>FPT Vietnam AI Challenge</p>
-            <p class="award__desc">Pitched a lost-and-found system combining retrieval with a RAG model, developed as a startup concept with a working proof of concept.</p>
-          </div>
-        </li>
-    
-        <li class="award reveal">
-          <span class="award__year">2021</span>
-          <div class="award__body">
-            <h3>Third Prize</h3>
-            <p>BKAI - Naver Challenge</p>
-            <p class="award__desc">Scene text recognition (OCR) under varied real-world conditions.</p>
-          </div>
-        </li>
-
-        <li class="award reveal">
-          <span class="award__year">2024</span>
-          <div class="award__body">
-            <h3>Finalist</h3>
-            <p>Zalo AI Challenge</p>
-            <p class="award__desc">Personalized generative model that produces advertisements from text descriptions.</p>
-          </div>
-        </li>
-
-      </ol>
-    </section>
   </main>
 
-  <!-- Footer -->
-
-
-  <script src="js/main.js"></script>
 </body>
 </html>
