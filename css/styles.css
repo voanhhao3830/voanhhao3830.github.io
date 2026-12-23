@@ -1,4 +1,4 @@
-/* Hao Vo — a simple, static academic homepage. */
+/* Hao Vo — a minimalist academic homepage. */
 :root {
   --blue: #2563eb;
   --ink: #172033;
@@ -32,11 +32,28 @@ img, video { display: block; max-width: 100%; }
 
 /* Introduction */
 .intro {
+  position: relative;
+  isolation: isolate;
   display: grid;
   grid-template-columns: minmax(0, 1fr) 224px;
   align-items: center;
   gap: 56px;
   margin-bottom: 56px;
+}
+
+/* Widen the scene while keeping it behind the introduction only. */
+.intro__scene {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: min(1200px, calc(100vw - 40px));
+  height: 100%;
+  transform: translateX(-50%);
+  z-index: -1;
+  pointer-events: none;
+  opacity: .55;
+  mask-image: radial-gradient(ellipse 75% 85% at 50% 55%, #000 35%, transparent 78%);
+  -webkit-mask-image: radial-gradient(ellipse 75% 85% at 50% 55%, #000 35%, transparent 78%);
 }
 
 .intro h1 {
